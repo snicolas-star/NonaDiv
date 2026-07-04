@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nona Div 🌸</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">Nona Div 🌸</div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#about">Tentang</a></li>
+            <li><a href="#motivation">Motivasi</a></li>
+            <li><a href="#reflection">Refleksi</a></li>
+            <li><a href="#countdown">Ulang Tahun</a></li>
+            <li><a href="#gallery">Galeri</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="hero-tag">
+                Sebuah tempat kecil yang dibuat dengan penuh kasih 🌷
+            </span>
+
+            <h1>Nona Div</h1>
+
+            <p>
+                Sosok yang indah, terus bertumbuh dalam setiap musim kehidupan,
+                belajar, bermimpi, dan bersinar dengan caranya sendiri.
+            </p>
+
+            <a href="#about" class="btn">
+                Jelajahi Lebih Lanjut
+            </a>
+
+        </div>
+
+        <div class="hero-card">
+
+            <img src="Nona.jpeg" alt="Nona Div">
+
+            <div class="card-info">
+                <h3>Nona Div</h3>
+                <p>09 Desember 2005</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- TENTANG -->
+    <section class="about" id="about">
+
+        <div class="section-title">
+            <h2>Tentang Nona</h2>
+        </div>
+
+        <div class="about-grid">
+
+            <div class="about-card">
+                <span>🎂</span>
+                <h3>Tanggal Lahir</h3>
+                <p>09 Desember 2005</p>
+            </div>
+
+            <div class="about-card">
+                <span>♐</span>
+                <h3>Zodiak</h3>
+                <p>Sagitarius</p>
+            </div>
+
+            <div class="about-card">
+                <span>🌸</span>
+                <h3>Kepribadian</h3>
+                <p>Lembut dan Kuat</p>
+            </div>
+
+            <div class="about-card">
+                <span>✨</span>
+                <h3>Impian</h3>
+                <p>Terus Bertumbuh Setiap Hari</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- MOTIVASI -->
+    <section class="motivation" id="motivation">
+
+        <div class="section-title">
+            <h2>Motivasi Hari Ini</h2>
+        </div>
+
+        <div class="motivation-box">
+
+            <h3 id="quote">
+                Kamu lebih kuat daripada yang kamu pikirkan.
+            </h3>
+
+            <button onclick="newQuote()">
+                Motivasi Lainnya
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- REFLEKSI -->
+    <section class="reflection" id="reflection">
+
+        <div class="section-title">
+            <h2>Untuk Nona...</h2>
+        </div>
+
+        <div class="reflection-box">
+
+            <textarea
+                id="reflectionText"
+                placeholder="Apa yang ingin kamu tuliskan hari ini?">
+            </textarea>
+
+            <button onclick="saveReflection()">
+                Simpan Tulisan
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- HITUNG MUNDUR ULANG TAHUN -->
+    <section class="countdown" id="countdown">
+
+        <div class="section-title">
+            <h2>Hitung Mundur Ulang Tahun 🎉</h2>
+        </div>
+
+        <div class="countdown-container">
+
+            <div class="time-box">
+                <h3 id="days">0</h3>
+                <p>Hari</p>
+            </div>
+
+            <div class="time-box">
+                <h3 id="hours">0</h3>
+                <p>Jam</p>
+            </div>
+
+            <div class="time-box">
+                <h3 id="minutes">0</h3>
+                <p>Menit</p>
+            </div>
+
+            <div class="time-box">
+                <h3 id="seconds">0</h3>
+                <p>Detik</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- GALERI -->
+    <section class="gallery" id="gallery">
+
+        <div class="section-title">
+            <h2>Galeri Kenangan</h2>
+        </div>
+
+        <div class="gallery-grid">
+
+            <div class="gallery-card">
+                <img src="Nona1.jpeg" alt="Kenangan 1">
+            </div>
+
+            <div class="gallery-card">
+                <img src="Nona2.jpeg" alt="Kenangan 2">
+            </div>
+
+            <div class="gallery-card">
+                <img src="Nona3.jpeg" alt="Kenangan 3">
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SURAT MASA DEPAN -->
+    <section class="future-letter">
+
+        <div class="letter-card">
+
+            <h2>Surat Untuk Nona di Masa Depan 🌷</h2>
+
+            <p>
+                Hai Nona,
+                <br><br>
+
+                Jika suatu hari kamu merasa lelah,
+                ingatlah sejauh apa kamu sudah berjalan.
+                <br><br>
+
+                Tetap percaya pada dirimu sendiri.
+                Tetap tersenyum.
+                Tetap bertumbuh.
+                <br><br>
+
+                Bab-bab terbaik dalam hidupmu
+                masih menunggu di depan sana.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h3>
+            Dibuat dengan doa, kasih, dan harapan baik 🌸
+        </h3>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
